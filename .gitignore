@@ -1,3 +1,2 @@
-[A[B*.log
 *.tmp
-node_module/
+*.node_modules/
