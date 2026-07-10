@@ -1,2 +1,1 @@
-Git-Project[D[D[D[D[D[D[D[D[D[D[D#Git-Project
-First Project using Git
+Git is a distributed version control system
